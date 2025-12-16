@@ -1,0 +1,14 @@
+# Gemini API Configuration - KHÔNG commit file này
+config/gemini_config.php
+
+# Cache files
+cache/
+*.cache
+
+# Composer
+vendor/
+composer.lock
+
+# Logs
+*.log
+error_log

@@ -1,0 +1,188 @@
+/* Footer chính */
+.footer-section {
+    background-color: #f8fbf9;
+    color: #fff;
+    padding: 40px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    text-align: left;
+}
+
+.footer-section .container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.footer-section .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-section .col-md-3 {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #393232;
+    text-transform: uppercase;
+}
+
+.footer-section p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #242625;
+}
+
+/* Danh sách liên kết */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #101010;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #FFC107;
+}
+
+.footer-links i {
+    margin-right: 8px;
+    color: #FFC107;
+}
+
+/* Mạng xã hội */
+.footer-social {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icon {
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #e9f7ef;
+    transform: scale(1.2);
+}
+
+/* Bottom Footer */
+.bottom-footer-section {
+    background-color: #FFC107;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.bottom-footer-section .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-payments {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.footer-payments li a {
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-payments li a:hover {
+    color: #e9f7ef;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #e9f7ef;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-section .col-md-3 {
+        flex: 0 0 100%;
+        text-align: center;
+    }
+
+    .footer-title {
+        font-size: 16px;
+    }
+
+    .footer-section p,
+    .footer-links a {
+        font-size: 12px;
+    }
+
+    .footer-social {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .social-icon {
+        font-size: 18px;
+    }
+
+    .bottom-footer-section .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-payments {
+        gap: 10px;
+    }
+
+    .footer-payments li a {
+        font-size: 20px;
+    }
+
+    .copyright {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-section {
+        padding: 20px 0;
+    }
+
+    .footer-title {
+        font-size: 14px;
+    }
+
+    .footer-social {
+        gap: 8px;
+    }
+
+    .social-icon {
+        font-size: 16px;
+    }
+}

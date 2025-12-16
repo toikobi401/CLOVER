@@ -1,0 +1,209 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(45deg, #e8f5e9, #b2dfdb, #c8e6c9, #f5f5f5);
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite;
+    overflow-x: hidden;
+}
+
+/* Gradient animation */
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Content wrapper and container styling */
+.content-wrapper .container {
+    max-width: 800px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    animation: fadeIn 0.5s ease-in-out;
+    box-sizing: border-box;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Heading */
+h2 {
+    color: #2e7d32;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px rgba(46, 125, 50, 0.2);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2rem;
+}
+
+/* Card styling */
+.card {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-title {
+    color: #2e7d32;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.card-body p {
+    color: #333;
+       justify-content: left;
+     align-items: left;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.card-body p strong {
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+/* Table styling */
+.table {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.table thead {
+    background: linear-gradient(90deg, #FFC107, #66bb6a);
+    color: white;
+}
+
+.table thead th {
+    border: none;
+    padding: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.table tbody td {
+    padding: 15px;
+    vertical-align: middle;
+    border-bottom: 1px solid rgba(200, 230, 201, 0.3);
+    color: #333;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Back button */
+.btn-secondary {
+    background: #ccc;
+    border: none;
+    color: #333;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+    margin-top: 20px;
+}
+
+.btn-secondary:hover {
+    background: #999;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .content-wrapper .container {
+        max-width: 90%;
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .card-title {
+        font-size: 1.3rem;
+    }
+
+    .card-body p {
+        font-size: 1rem;
+    }
+
+    .table thead th {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+
+    .table tbody td {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+
+    .btn-secondary {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .content-wrapper .container {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .card-title {
+        font-size: 1.2rem;
+    }
+
+    .card-body p {
+        font-size: 0.9rem;
+    }
+
+    .table {
+        font-size: 0.8rem;
+    }
+
+    .table thead th {
+        padding: 10px;
+    }
+
+    .table tbody td {
+        padding: 10px;
+    }
+
+    .btn-secondary {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+    }
+}

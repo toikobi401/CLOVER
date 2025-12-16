@@ -1,0 +1,260 @@
+/* Định nghĩa riêng cho header */
+.header {
+    position: fixed; /* Cố định header ở đầu trang */
+    top: 0;
+    left: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    z-index: 10000;
+    padding: 10px 20px;
+}
+
+/* Phần trên của header */
+.header-top {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Logo */
+.header-logo img {
+    height: 120px;
+    width: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.header-logo img:hover {
+    transform: scale(1.05);
+}
+
+/* Thanh tìm kiếm */
+.header-search {
+    flex: 1;
+    max-width: 500px;
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 40px 10px 15px;
+    border: 2px solid #FFC107;
+    border-radius: 25px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #FFA000;
+}
+
+.search-btn {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #FFC107;
+    font-size: 16px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.search-btn:hover {
+    color: #FFA000;
+}
+
+/* Actions bên phải */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Icon giỏ hàng */
+.header-icon {
+    position: relative;
+    color: #FFC107;
+    font-size: 20px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.header-icon:hover {
+    color: #FFA000;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #FFC107;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 50%;
+    padding: 2px 6px;
+}
+
+/* Hamburger menu */
+.hamburger {
+    display: none;
+    font-size: 20px;
+    color: #FFC107;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.hamburger:hover {
+    color: #FFA000;
+}
+
+/* Menu điều hướng */
+.header-nav {
+    background-color: #FFC107;
+    padding: 10px 0;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.nav-list {
+    max-width: 1240px;
+    margin: 0 auto;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-link {
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #e9f7ef;
+}
+
+/* Nút Đăng nhập và Đăng ký */
+.header-btn {
+    padding: 8px 15px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.login-btn {
+    background-color: #FFC107;
+    color: #fff;
+}
+
+.login-btn:hover {
+    background-color: #FFA000;
+    transform: translateY(-2px);
+}
+
+.register-btn {
+    background-color: #ff6f61;
+    color: #fff;
+}
+
+.register-btn:hover {
+    background-color: #e65b50;
+    transform: translateY(-2px);
+}
+
+
+body {
+    padding-top: 140px; /* Điều chỉnh dựa trên chiều cao header */
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .header-top {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-search {
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .header-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .header-nav {
+        display: none;
+        position: fixed;
+        top: 120px;
+        left: 0;
+        width: 100%;
+        background-color: #FFC107;
+    }
+
+    .header-nav.active {
+        display: block;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    .nav-link {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-logo img {
+        height: 40px;
+    }
+
+    .search-input {
+        padding: 8px 35px 8px 12px;
+        font-size: 14px;
+    }
+
+    .search-btn {
+        font-size: 14px;
+    }
+
+    .header-icon {
+        font-size: 18px;
+    }
+
+    .login-btn, .register-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    body {
+        padding-top: 120px;
+    }
+
+    .header-nav {
+        top: 100px;
+    }
+}

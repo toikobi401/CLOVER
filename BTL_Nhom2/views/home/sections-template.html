@@ -1,0 +1,155 @@
+<!-- ==========================================
+     VALUE PROPOSITIONS SECTION
+     Thêm sau slideshow và trước category cards
+     ========================================== -->
+<div class="value-propositions">
+    <div class="container">
+        <h2 style="text-align: center; font-size: 32px; color: var(--text-primary); margin-bottom: var(--space-md);">
+            Tại sao chọn chúng tôi?
+        </h2>
+        <div class="value-props-grid">
+            <div class="value-prop-card">
+                <div class="value-prop-icon">
+                    🚚
+                </div>
+                <h3>Giao hàng nhanh 2h</h3>
+                <p>Đặt hàng trước 10h, nhận hàng trong 2 giờ. Cam kết tươi sống đến tận tay bạn.</p>
+            </div>
+            
+            <div class="value-prop-card">
+                <div class="value-prop-icon">
+                    🥬
+                </div>
+                <h3>100% Organic</h3>
+                <p>Trồng theo tiêu chuẩn hữu cơ, không thuốc trừ sâu. Chứng nhận VietGAP, GlobalGAP.</p>
+            </div>
+            
+            <div class="value-prop-card">
+                <div class="value-prop-icon">
+                    💰
+                </div>
+                <h3>Giá tốt nhất</h3>
+                <p>Nhập từ nông trại trực tiếp. Cam kết hoàn tiền 100% nếu tìm thấy giá rẻ hơn.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ==========================================
+     STATISTICS SECTION
+     Thêm sau product section
+     ========================================== -->
+<div class="statistics-section">
+    <div class="stats-grid">
+        <div class="stat-item">
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Khách hàng tin dùng</div>
+        </div>
+        
+        <div class="stat-item">
+            <div class="stat-number">1,000+</div>
+            <div class="stat-label">Sản phẩm organic</div>
+        </div>
+        
+        <div class="stat-item">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Đơn hàng mỗi ngày</div>
+        </div>
+        
+        <div class="stat-item">
+            <div class="stat-number">4.8/5</div>
+            <div class="stat-label">Đánh giá trung bình</div>
+        </div>
+    </div>
+</div>
+
+<!-- ==========================================
+     TESTIMONIALS SECTION
+     Thêm sau statistics
+     ========================================== -->
+<div class="social-proof">
+    <div class="container">
+        <h2 style="text-align: center; font-size: 32px; color: var(--text-primary); margin-bottom: var(--space-md);">
+            Khách hàng nói gì về chúng tôi
+        </h2>
+        
+        <div class="testimonials-slider">
+            <div class="testimonial-card">
+                <div class="testimonial-quote">
+                    Rau củ ở đây rất tươi, giao hàng nhanh chóng. Tôi đặt hàng lúc 9h sáng, 11h đã có hàng. Chất lượng vượt mong đợi!
+                </div>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">NH</div>
+                    <div class="testimonial-info">
+                        <div class="testimonial-name">Nguyễn Thị Hương</div>
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐ 5.0</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-quote">
+                    Mình rất hài lòng với dịch vụ. Hoa quả organic chất lượng cao, giá cả hợp lý. Sẽ tiếp tục ủng hộ!
+                </div>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">TM</div>
+                    <div class="testimonial-info">
+                        <div class="testimonial-name">Trần Minh</div>
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐ 5.0</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-quote">
+                    Từ khi biết shop này, gia đình mình chỉ mua rau củ ở đây. Tươi, sạch, an toàn cho sức khỏe. Highly recommended!
+                </div>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">LH</div>
+                    <div class="testimonial-info">
+                        <div class="testimonial-name">Lê Hoàng</div>
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐ 5.0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ==========================================
+     SCRIPT: Initialize Testimonials Slider
+     Thêm vào cuối file (trước </body>)
+     ========================================== -->
+<script>
+$(document).ready(function(){
+    // Initialize testimonials slider if Slick is available
+    if (typeof $.fn.slick !== 'undefined') {
+        $('.testimonials-slider').slick({
+            dots: true,
+            infinite: true,
+            speed: 500,
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 5000,
+            arrows: false,
+            responsive: [
+                {
+                    breakpoint: 1024,
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 1
+                    }
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 1
+                    }
+                }
+            ]
+        });
+    }
+});
+</script>

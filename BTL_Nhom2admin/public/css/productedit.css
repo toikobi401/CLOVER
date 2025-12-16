@@ -1,0 +1,242 @@
+/* productedit.css */
+
+/* Body styling with gradient background */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(45deg, #e8f5e9, #b2dfdb, #c8e6c9, #f5f5f5);
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite;
+    overflow-x: hidden;
+}
+
+/* Gradient animation */
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Content wrapper and container styling */
+.content-wrapper .container {
+    max-width: 900px; /* Tăng từ 600px lên 900px (1.5 lần) */
+    padding: 45px; /* Tăng từ 30px lên 45px để cân đối */
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    animation: fadeIn 0.5s ease-in-out;
+    box-sizing: border-box;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Heading */
+h2 {
+    color: #2e7d32;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px; /* Tăng từ 20px lên 30px để cân đối */
+    text-shadow: 1px 1px 3px rgba(46, 125, 50, 0.2);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.5rem; /* Tăng từ 2rem lên 2.5rem */
+}
+
+/* Alert messages */
+.alert {
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: none;
+}
+
+.alert-success {
+    background: rgba(200, 230, 201, 0.6);
+    color: #2e7d32;
+}
+
+.alert-danger {
+    background: rgba(239, 154, 154, 0.6);
+    color: #d32f2f;
+}
+
+.btn-close {
+    color: #333;
+    opacity: 0.7;
+}
+
+.btn-close:hover {
+    opacity: 1;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Tăng từ 20px lên 30px để cân đối */
+}
+
+.form-label {
+    color: #2e7d32;
+    font-weight: 600;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.3rem; /* Tăng từ 1.1rem lên 1.3rem */
+}
+
+.form-control {
+    border: 2px solid rgba(200, 230, 201, 0.5);
+    border-radius: 25px;
+    padding: 15px 50px; /* Tăng từ 12px 40px lên 15px 50px để cân đối */
+    background: rgba(255, 255, 255, 0.6);
+    color: #333;
+    font-size: 1.2rem; /* Tăng từ 1rem lên 1.2rem */
+    transition: all 0.4s ease;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-control:focus {
+    border-color: #FFC107;
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 12px rgba(76, 175, 80, 0.4);
+    outline: none;
+}
+
+textarea.form-control {
+    min-height: 150px; /* Tăng từ 100px lên 150px */
+    resize: vertical;
+}
+
+input[type="checkbox"] {
+    margin-left: 15px; /* Tăng từ 10px lên 15px */
+    transform: scale(1.2); /* Tăng kích thước checkbox */
+}
+
+/* Image preview */
+img {
+    max-width: 150px; /* Tăng từ 100px lên 150px (1.5 lần) */
+    height: auto;
+    border-radius: 4px;
+    margin-top: 15px; /* Tăng từ 10px lên 15px */
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(90deg, #FFC107, #66bb6a);
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 15px 30px; /* Tăng từ 12px 25px lên 15px 30px */
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.3rem; /* Tăng từ 1.1rem lên 1.3rem */
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #388e3c, #43a047);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.6);
+}
+
+.btn-secondary {
+    background: #ccc;
+    border: none;
+    color: #333;
+    font-weight: 600;
+    padding: 15px 30px; /* Tăng từ 12px 25px lên 15px 30px */
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.3rem; /* Tăng từ 1.1rem lên 1.3rem */
+    margin-left: 15px; /* Tăng từ 10px lên 15px */
+}
+
+.btn-secondary:hover {
+    background: #999;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .content-wrapper .container {
+        max-width: 90%;
+        padding: 30px; /* Giảm từ 45px về 30px để cân đối trên màn nhỏ */
+    }
+
+    h2 {
+        font-size: 2rem; /* Giảm từ 2.5rem về 2rem */
+    }
+
+    .form-label {
+        font-size: 1.1rem; /* Giảm từ 1.3rem về 1.1rem */
+    }
+
+    .form-control {
+        font-size: 1rem; /* Giảm từ 1.2rem về 1rem */
+        padding: 12px 40px; /* Giảm từ 15px 50px về 12px 40px */
+    }
+
+    .btn-primary, .btn-secondary {
+        font-size: 1.1rem; /* Giảm từ 1.3rem về 1.1rem */
+        padding: 12px 25px; /* Giảm từ 15px 30px về 12px 25px */
+    }
+
+    img {
+        max-width: 120px; /* Giảm từ 150px về 120px */
+    }
+}
+
+@media (max-width: 576px) {
+    .content-wrapper .container {
+        padding: 20px; /* Giảm từ 30px về 20px */
+    }
+
+    h2 {
+        font-size: 1.6rem; /* Giảm từ 2rem về 1.6rem */
+    }
+
+    .form-label {
+        font-size: 0.9rem; /* Giảm từ 1.1rem về 0.9rem */
+    }
+
+    .form-control {
+        font-size: 0.8rem; /* Giảm từ 1rem về 0.8rem */
+        padding: 10px 30px; /* Giảm từ 12px 40px về 10px 30px */
+    }
+
+    .btn-primary, .btn-secondary {
+        font-size: 0.9rem; /* Giảm từ 1.1rem về 0.9rem */
+        padding: 10px 20px; /* Giảm từ 12px 25px về 10px 20px */
+    }
+
+    img {
+        max-width: 90px; /* Giảm từ 120px về 90px */
+    }
+
+    .btn-secondary {
+        margin-left: 0;
+        margin-top: 15px; /* Tăng từ 10px lên 15px */
+    }
+}

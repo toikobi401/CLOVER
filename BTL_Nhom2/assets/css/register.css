@@ -1,0 +1,180 @@
+
+body.register-body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Khung form đăng ký */
+.register-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 40px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); 
+    border-radius: 15px; 
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15); 
+    margin-top: 40px;
+    margin-bottom: 40px; 
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Hiệu ứng fade-in */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.register-container h2 {
+    font-size: 32px; 
+    color: #FFC107;
+    margin-bottom: 30px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.form-group {
+    margin-bottom: 25px; 
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px; 
+    border: 2px solid #FFC107;
+    border-radius: 30px; 
+    font-size: 16px; 
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #fff;
+}
+
+.form-group input:focus {
+    border-color: #FFA000;
+    box-shadow: 0 0 10px rgba(255, 193, 7, 0.4); 
+    transform: scale(1.03);
+}
+
+.register-btn {
+    width: 100%;
+    padding: 15px; 
+    background: linear-gradient(to right, #FFC107, #FFD54F);
+    color: #fff;
+    border: none;
+    border-radius: 30px; 
+    font-size: 18px; 
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.register-btn:hover {
+    background: linear-gradient(to right, #FFA000, #FFB300);
+    transform: translateY(-3px); 
+    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.5);
+}
+
+.error {
+    color: #e74c3c;
+    font-size: 15px;
+    margin-bottom: 20px;
+    background-color: rgba(231, 76, 60, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.success {
+    color: #FFD54F;
+    font-size: 15px;
+    margin-bottom: 20px;
+    background-color: rgba(46, 204, 113, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.register-container p {
+    font-size: 15px;
+    color: #333;
+    margin-top: 20px;
+}
+
+.register-container a {
+    color: #FFC107;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.register-container a:hover {
+    color: #FFA000;
+    text-decoration: underline;
+}
+
+/* Validation Error Styles */
+.form-group.error input {
+    border-color: #e74c3c;
+    background-color: #ffe6e6;
+}
+
+.form-group .error-message {
+    color: #e74c3c;
+    font-size: 13px;
+    margin-top: 5px;
+    display: none;
+    animation: slideDown 0.3s ease;
+}
+
+.form-group.error .error-message {
+    display: block;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-group input:valid:not(:placeholder-shown) {
+    border-color: #27ae60;
+}
+
+.form-group input.touched:invalid {
+    border-color: #e74c3c;
+}
+
+/* Password strength indicator */
+.password-strength {
+    margin-top: 5px;
+    font-size: 12px;
+    display: none;
+}
+
+.password-strength.show {
+    display: block;
+}
+
+.password-strength.weak {
+    color: #e74c3c;
+}
+
+.password-strength.medium {
+    color: #f39c12;
+}
+
+.password-strength.strong {
+    color: #27ae60;
+}

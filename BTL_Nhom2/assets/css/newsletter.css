@@ -1,0 +1,130 @@
+/* Cấu trúc tổng thể */
+#newsletter {
+    background-color: #fff;
+    border-top: 1px solid #e4e7ed;
+    border-bottom: 4px solid #FFC107; 
+    padding: 40px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Container nội dung */
+.newsletter {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Dòng chữ tiêu đề */
+.newsletter p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Chữ in đậm */
+.newsletter p strong {
+    font-weight: 700;
+    color: #111;
+}
+
+/* Form đăng ký */
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+/* Ô nhập email */
+.newsletter input[type="email"] {
+    width: 300px;
+    padding: 10px 15px;
+    border: 1px solid #e4e7ed;
+    border-radius: 30px 0 0 30px;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Nút đăng ký */
+.newsletter button {
+    padding: 10px 20px;
+    background-color: #FFC107;
+    border: none;
+    border-radius: 0 30px 30px 0;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter button i {
+    margin-right: 6px;
+}
+
+.newsletter button:hover {
+    background-color: #FFA000;
+}
+
+/* Mạng xã hội */
+.newsletter-follow {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.newsletter-follow li {
+    display: inline-block;
+}
+
+.newsletter-follow li a {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #e4e7ed;
+    text-align: center;
+    line-height: 36px;
+    font-size: 16px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.newsletter-follow li a:hover {
+    background-color: #8BC34A;
+    color: #fff;
+    border-color: #8BC34A;
+}
+
+/* Thêm icon nền thư ở bên trái */
+#newsletter::before {
+    content: "\f0e0";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    font-size: 160px;
+    color: #e4e7ed;
+    position: absolute;
+    left: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.3;
+    z-index: 0;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .newsletter form {
+        flex-direction: column;
+    }
+
+    .newsletter input[type="email"],
+    .newsletter button {
+        width: 90%;
+        border-radius: 30px;
+        margin: 5px 0;
+    }
+}
